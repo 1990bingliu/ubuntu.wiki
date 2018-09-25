@@ -1,4 +1,4 @@
-# env_install
+# 运行环境安装
 ```
 #! /bin/bash
 
@@ -61,7 +61,7 @@ sudo make install
 sudo service apache2 restart
 ```
 
-# env_config
+# 环境配置
 ```
 #! /bin/bash
 
