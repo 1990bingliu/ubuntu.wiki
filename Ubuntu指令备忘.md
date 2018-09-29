@@ -2,3 +2,5 @@
 * 查看所有进程 `ps -aux` (查看包含fpm字符的进程 `ps -aux | grep fpm`)
 * 查看指定进程的pid `pidof -x nginx`
 * 杀死pid=234的进程 `kill 234` ( 杀死顽固进程`kill -9 233`)
+
+* 创建软连接时后，cat 查看软连接 报 `too many levels of symbolic links` 解决办法：创建时需要用绝对路径
