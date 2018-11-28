@@ -8,5 +8,6 @@
 * 进入root权限，`$ sudo su` 退出root权限 `$ exit`
 
 # 查看端口号
-* 查看所有占用的端口号 `$ netstat -ap`
-* 筛选查看端口号 `netstat -ap | grep <keyword>`
+* 查看所有占用的端口号 `$ netstat -apn`
+* 筛选查看网络 `$ netstat -apn | grep <keyword>`
+* 指定端口查看 `$ sudo lsof -i:<Port No.>`
