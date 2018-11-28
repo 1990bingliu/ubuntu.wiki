@@ -6,3 +6,7 @@
 * 创建软连接时后，cat 查看软连接 报 `too many levels of symbolic links` 解决办法：创建时需要用绝对路径
 
 * 进入root权限，`$ sudo su` 退出root权限 `$ exit`
+
+# 查看端口号
+* 查看所有占用的端口号 `$ netstat -ap`
+* 筛选查看端口号 `netstat -ap | grep <keyword>`
