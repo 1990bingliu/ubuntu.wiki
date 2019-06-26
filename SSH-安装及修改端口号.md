@@ -18,3 +18,12 @@ $ sudo apt-get install openssh-server
 $ sudo apt-get install openssh-client
 
 ```
+##  如何修改ssh服务端的端口号
+
+1. 找开配置文件
+```
+sudo vim /etc/ssh/sshd_config
+```
+
+2. 修改 Port ,新增Port 123456
+3. 重启ssh服务`$ sudo service ssh restart`
