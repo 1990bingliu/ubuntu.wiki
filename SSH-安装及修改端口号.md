@@ -27,3 +27,7 @@ sudo vim /etc/ssh/sshd_config
 
 2. 修改 Port ,新增Port 123456
 3. 重启ssh服务`$ sudo service ssh restart`
+4. 查看一下端口是否正常监听
+```
+netstat -an | grep "LISTEN "
+```
