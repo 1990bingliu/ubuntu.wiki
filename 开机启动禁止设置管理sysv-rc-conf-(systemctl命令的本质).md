@@ -1,3 +1,9 @@
+## 开机自动启用 禁用服务
+```
+$ sudo systemctl disable xxx
+$ sudo systemctl enable xxx
+```
+
 ## 安装管理程序sysv-rc-conf
 ```
 sudo apt-get. install sysv-rc-conf
