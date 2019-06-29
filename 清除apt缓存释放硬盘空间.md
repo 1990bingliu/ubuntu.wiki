@@ -1,4 +1,4 @@
-### clean_cahe.sh
+### clean_cache.sh
 
 ```
 #! /bin/bash
