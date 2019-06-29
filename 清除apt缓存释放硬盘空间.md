@@ -1,3 +1,4 @@
+```
 #! /bin/bash
 
 echo 'cache size:'
@@ -11,3 +12,4 @@ echo 'clear end.'
 echo ''
 echo 'now cache folder size is:'
 sudo du -sh /var/cache/apt
+```
