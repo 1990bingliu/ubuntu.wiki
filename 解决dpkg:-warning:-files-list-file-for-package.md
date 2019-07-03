@@ -39,4 +39,5 @@ do
   i=`expr $i + 1`
 done
 ```
-
+- step.3 给权限 `$ sudo chmod 777 autoinstall`
+- step.4 执行脚本 `$ sudo ./autoinstall`
