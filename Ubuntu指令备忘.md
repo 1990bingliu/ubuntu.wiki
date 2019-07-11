@@ -12,3 +12,11 @@
 * 查看所有占用的端口号 `$ netstat -apn`
 * 筛选查看网络 `$ netstat -apn | grep <keyword>`
 * 指定端口查看 `$ sudo lsof -i:<Port No.>`
+
+# 备忘
+1. 选择默认文本编辑器 `sudo select-editor`  （如修改定时任务`crontab -e`）
+
+# 加压\解压\查看tar.gz包
+1. 加压`tar -cvzf abc.tar.gz abc/` (不带abc文件夹，则为：abc/*)
+2. 解压`tar -zxvf abc.tar.gz tmp/`
+3. 查看`tar -tvf abc.tar.gz`
