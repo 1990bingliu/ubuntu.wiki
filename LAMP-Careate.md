@@ -17,7 +17,7 @@ sudo apt-get install openssl
 
 sudo sed -i 's/^Listen 80$/Listen 8081/g' /etc/apache2/ports.conf
 sudo service apache2 restart
-sudo pat-get install nginx
+sudo apt-get install nginx
 
 #sudo apt-get install curl
 #sudo curl -s https://getcomposer.org/installer | sudo php
