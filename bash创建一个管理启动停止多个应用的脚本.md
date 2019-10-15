@@ -33,3 +33,10 @@ else
 	echo "Please make sure the position variable is start or stop."
 fi
 ```
+
+分析
+shell 内置参数 $!
+上面脚本中$$和$!是内置。 
+$$表示的是当前进程id 
+$!表示的是上一个后台进程
+所以echo "$!"这句一定要放到启动kibana命令的后面。echo "$!" > pid就是将上一个后台进程ID也就是进程id重定向到pid中。 
